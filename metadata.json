@@ -1,0 +1,6 @@
+{
+  "name": "نور الهداية - Noor Alhidayah",
+  "description": "موسوعة إسلامية رقمية شاملة للقراءة النصية تجمع القرآن الكريم والقراءات العشر والتفسير والحديث والسنة والسيرة وقصص الأنبياء والصحابة والكتب الإسلامية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
